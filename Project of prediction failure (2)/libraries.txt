@@ -1,0 +1,12 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+Adafruit MPU6050
+OneWire
+Adafruit Unified Sensor
+DallasTemperature
+SimpleKalmanFilter
+RunningStats
+ESP Mail Client
+ArduinoJson
+107-Arduino-APDS-9950
